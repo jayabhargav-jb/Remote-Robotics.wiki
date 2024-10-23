@@ -10,10 +10,8 @@ Task is to create an autonomous mapping solution using our provided ROS-enabled 
 You'll be working with our custom ROS-enabled robot platform:
 - Base: Differential drive mobile robot
 - Sensor: 360° 2D LIDAR Scanner
-- Maximum velocities:
-  - Linear: ±1.0 m/s
-  - Angular: ±1.0 rad/s
-- ROS2 Humble is version ROS
+- Maximum velocities are limited
+- ROS2 Humble is version of ROS to be used.
 
 ### What's Provided 
 1. **ROS Topics**:
@@ -25,12 +23,14 @@ You'll be working with our custom ROS-enabled robot platform:
    ## Subscribing (Sensor Data)
    Topic: /scan
    Type: sensor_msgs/LaserScan
+   Topic: /map
+   Type: nav_msgs/OccpancyGrid
+   Topic: /odom
+   type: nav_msgs/Odometery
    ```
 
 2. **Testing Environment**:
-   - Indoor arena with various obstacles
-   - Arena size: 8m x 8m
-   - Multiple rooms and corridors
+   - Indoor area with a specific track which has to be traversed
    - Starting position will be consistent across runs
 
 
@@ -47,22 +47,20 @@ You'll be working with our custom ROS-enabled robot platform:
 ### Testing Process 
 1. Submit your code file
 2. We'll load it onto the robot
-3. Your code runs for maximum 10 minutes
+3. Your code runs for maximum 30 minutes
 4. Map quality assessment
-5. Multiple attempts allowed within the alloted time limit
+5. Multiple attempts allowed within the allotted time limit
 
 ### Important Notes 
 1. **Code Restrictions**:
    - Only standard Python libraries allowed
-   - ROS packages: rospy, geometry_msgs, sensor_msgs
+   - ROS packages: rospy, geometry_msgs, sensor_msgs, Nav2, tf transformations
    - No external mapping libraries
    - No pre-built SLAM solutions
 
 
 
-### FAQ ❓
+### FAQ 
 
-### Contact 📞
+### Contact 
 
-
-Good luck, and may the best team win🏆
