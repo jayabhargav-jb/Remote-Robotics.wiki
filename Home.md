@@ -1,20 +1,21 @@
 # ReRo Hackathon ROS Bot Documentation
 ## Hackathon Challenge Brief
 
-### Challenge Overview 🎯
+### Challenge Overview 
 Task is to create an autonomous mapping solution using our provided ROS-enabled robot. You'll be implementing SLAM (Simultaneous Localization and Mapping) in a single Python file that will run as a ROS node.
 
 
 
-### The Robot 🤖
+### The Robot 
 You'll be working with our custom ROS-enabled robot platform:
 - Base: Differential drive mobile robot
 - Sensor: 360° 2D LIDAR Scanner
 - Maximum velocities:
   - Linear: ±1.0 m/s
   - Angular: ±1.0 rad/s
+- ROS2 Humble is version ROS
 
-### What's Provided 🛠️
+### What's Provided 
 1. **ROS Topics**:
    ```
    ## Publishing (Control)
@@ -42,42 +43,22 @@ You'll be working with our custom ROS-enabled robot platform:
 4. Proper handling of ROS shutdown
 5. Code must run without errors for the full duration
 
-#### Should Have:
-1. Efficient exploration strategy
-2. Obstacle avoidance
-3. Coverage tracking
-4. Clean, commented code
 
-#### Nice to Have:
-1. Visualization of mapping progress
-2. Dynamic speed adjustment
-3. Recovery behaviors
-4. Loop closure detection
-
-### Testing Process 🧪
+### Testing Process 
 1. Submit your code file
 2. We'll load it onto the robot
 3. Your code runs for maximum 10 minutes
 4. Map quality assessment
-5. Multiple attempts allowed within the hackathon time limit
+5. Multiple attempts allowed within the alloted time limit
 
-### Important Notes ⚠️
+### Important Notes 
 1. **Code Restrictions**:
    - Only standard Python libraries allowed
    - ROS packages: rospy, geometry_msgs, sensor_msgs
    - No external mapping libraries
    - No pre-built SLAM solutions
 
-3. **Safety Requirements**:
-   - Maximum linear velocity: 1.0 m/s
-   - Maximum angular velocity: 1.0 rad/s
-   - Must implement basic collision avoidance
 
-
-### Emergency Procedures 🚨
-- Stop button on the code upload platform
-- 
-- 
 
 ### FAQ ❓
 
